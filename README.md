@@ -73,7 +73,7 @@ a fresh clone/deployment.
 
 - **Code + data (this repo):** GitHub.
 - **Trained model weights:** published separately to a Hugging Face Hub model repo
-  (`mkianih/banking-intent-classifier`), not committed to git.
+  (`mkianih/ai-banking-intent-classifier`), not committed to git.
 - **Live demo:** a Hugging Face Space running `app.py`, which downloads the model from
   the Hub repo above at startup.
 

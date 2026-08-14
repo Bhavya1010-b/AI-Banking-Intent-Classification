@@ -15,7 +15,7 @@ from src.inference import predict_safe
 BASE_DIR = Path(__file__).parent
 LOCAL_MODEL_DIR = BASE_DIR / "models" / "roberta_lora_merged"
 LOCAL_LABEL_ENCODER_PATH = BASE_DIR / "models" / "mlp" / "label_encoder.joblib"
-HF_MODEL_REPO = "mkianih/banking-intent-classifier"
+HF_MODEL_REPO = "mkianih/ai-banking-intent-classifier"
 
 DEVICE = torch.device("mps" if torch.backends.mps.is_available() else "cpu")
 
