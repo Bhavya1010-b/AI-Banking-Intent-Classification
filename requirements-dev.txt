@@ -1,0 +1,3 @@
+# Dev/test-only deps, not needed to run the notebook or the deployed app.
+pytest==9.1.1
+playwright==1.62.0

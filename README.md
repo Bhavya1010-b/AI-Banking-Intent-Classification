@@ -43,7 +43,10 @@ where the MLP baseline was already effectively saturated, is in the notebook's
 │   ├── lora_model.py            # LoRA-adapted RoBERTa builder
 │   └── inference.py             # shared redact -> tokenize -> classify pipeline
 ├── datasets/                   # Banking77 train/test CSVs
-└── tests/test_pii.py           # PII redaction unit tests
+├── requirements-dev.txt        # pytest + playwright (UI tests only)
+└── tests/
+    ├── test_pii.py               # PII redaction unit tests
+    └── test_app_ui.py            # Playwright UI tests (renders, redact->classify, dark mode)
 ```
 
 Trained model artifacts (`models/`) aren't stored in this repo — they're produced
@@ -98,6 +101,21 @@ see the notebook's "AI best practices: PII protection" section for examples, and
   good enough.
 
 See the notebook's "Conclusions and next steps" section for the full write-up.
+
+## Testing
+
+```bash
+pip install -r requirements-dev.txt
+playwright install chromium
+python -m pytest tests/ -v
+```
+
+`tests/test_pii.py` covers the redaction regexes directly. `tests/test_app_ui.py` launches
+`app.py` and drives it with Playwright — checking the UI renders, that a query containing
+PII is redacted before classification and produces a sane prediction, and that the
+security-note text stays readable in both light and dark mode (a real contrast bug this
+suite caught: Gradio's dark-mode text color washed out static light-mode CSS colors on a
+light-green background).
 
 ## Next steps
 
