@@ -5,8 +5,8 @@ An end-to-end NLP system that classifies customer banking queries into one of 77
 baseline against `roberta-base` fine-tuned with **LoRA** (Low-Rank Adaptation), with a
 PII-redaction layer in front of inference.
 
-**Live demo:** _link added after deployment_
-**Model weights:** _link added after upload to the Hugging Face Hub_
+**Live demo:** https://huggingface.co/spaces/mkianih/ai-banking-intent-classifier
+**Model weights:** https://huggingface.co/mkianih/ai-banking-intent-classifier
 **Notebook:** [`notebooks/banking_classification_BERT.ipynb`](notebooks/banking_classification_BERT.ipynb)
 
 ## Business understanding
