@@ -1,0 +1,31 @@
+# Course-provided materials (proprietary, not part of this original portfolio work)
+ProjectInstructions.txt
+banking_classification_BERT_solution.ipynb
+
+# Python
+.venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Trained model artifacts — hosted on the Hugging Face Hub instead, not GitHub
+models/
+
+# Training scratch output
+temp_results/
+temp_predictions/
+logs/
+runs/
+.pytest_cache/
+
+# Secrets — never commit tokens
+*.token
+.hf_token
+.env
+Token.txt
+
+# OS
+.DS_Store
+
+# Claude Code harness state
+.claude/

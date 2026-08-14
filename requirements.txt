@@ -1,0 +1,23 @@
+# Trimmed to packages actually imported by src/, app.py, and the notebook (the original
+# template also listed torchvision/torchaudio/torchtext/timm/opencv-python/yfinance/gensim,
+# none of which this text-classification project uses). Versions are pinned to what was
+# tested together on Python 3.11 — the course's original pins (torch==2.4.1,
+# transformers==4.34.1, huggingface-hub==0.17.3) don't mutually resolve with a current
+# peft/accelerate/datasets/gradio stack, so the deep-learning packages were updated as a
+# consistent, verified-working set.
+numpy==2.2.6
+pandas==2.3.3
+scipy==1.15.3
+scikit-learn==1.7.2
+joblib==1.4.2
+matplotlib==3.10.7
+seaborn==0.13.2
+wordcloud==1.9.6
+torch==2.13.0
+transformers==5.15.0
+huggingface-hub==1.27.0  # also imported directly by app.py (hf_hub_download)
+safetensors==0.8.0
+peft==0.20.0
+datasets==5.0.1
+accelerate==1.14.0
+gradio==6.24.0
